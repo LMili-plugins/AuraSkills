@@ -49,7 +49,6 @@ dependencies {
     compileOnly("org.jetbrains:annotations:24.1.0")
     compileOnly("org.spigotmc:spigot-api:26.1-R0.1-SNAPSHOT")
     // LMili API (provided by the server at runtime; scheduling goes through the Folia path)
-    compileOnly("io.github.xucy10:lmili-api:26.2-R0.3")
     compileOnly("me.clip:placeholderapi:2.11.6")
     compileOnly("com.sk89q.worldguard:worldguard-bukkit:7.0.5") {
         exclude("org.spigotmc", "spigot-api")
